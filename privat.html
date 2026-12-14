@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Laddbox för villa och hem – installerad av behöriga elinstallatörer – NEWEL</title>
-<meta name="description" content="Laddbox hemma, installerad av behöriga elinstallatörer. NEWEL hjälper dig från kontakt till färdig installation, med support.">
+<title>El, laddbox och LED för villa och hem – NEWEL</title>
+<meta name="description" content="Laddbox, LED-belysning och elinstallationer – utfört av behöriga elinstallatörer, med en kontakt hela vägen.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
 <style>
 body{margin:0;font-family:Roboto,system-ui,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:26px;color:var(--newel-black);background:var(--white)}
@@ -61,6 +61,51 @@ header nav .dd-panel a[aria-current="page"]{font-weight:700;background:var(--lig
 </style>
 <link rel="stylesheet" href="assets/site.css?v=3">
 <style>:root{--white:#ffffff;--light-grey:#eeeeee;--newel-grey:#676867;--newel-black:#262625;--ink-strong:#1a1a1a;--accent-fill:#f15b22;--newel-orange:#f15b28;--orange-50:#fff4ee;--orange-100:#ffe7db;--orange-200:#ffcfb8;--orange-300:#ffb08e;--orange-400:#ff8557;--orange-600:#d0481f;--orange-700:#ab381b;--orange-800:#862b18;--orange-900:#662215;--orange-950:#411008}</style>
+<style>
+/* NEWEL designspråk */
+.stack{display:flex;flex-direction:column;gap:32px}
+.intro{display:flex;flex-direction:column;gap:8px;max-width:720px}
+.lead{font-size:18px;line-height:28px}
+.btn-row{display:flex;flex-wrap:wrap;gap:16px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.hero-text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero-img{flex:1 1 480px;min-width:0;width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:12px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card2{display:flex;flex-direction:column;gap:16px;padding:28px 24px;border:1px solid transparent;border-radius:12px;background:var(--light-grey);color:var(--newel-black);text-decoration:none;transition:background .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+.on-grey .card2{background:var(--white)}
+.card2:hover{background:var(--white);border-color:#d6d6d6;box-shadow:0 10px 24px rgba(38,38,37,.12);transform:translateY(-2px);text-decoration:none !important}
+a.card2:focus-visible{outline:3px solid var(--newel-orange);outline-offset:2px}
+.card2 h3{margin:0;font-size:20px;line-height:28px;font-weight:700}
+.card2 p{color:var(--newel-grey)}
+.ic{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:12px;background:var(--accent-fill);color:var(--ink-strong);transition:background .15s ease,color .15s ease}
+.ic svg{width:26px;height:26px}
+.card2:hover .ic{background:var(--newel-black);color:var(--white)}
+.more{margin-top:auto;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.more span{display:inline-block;transition:transform .15s ease}
+.card2:hover .more span{transform:translateX(4px)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px 24px}
+.steps li{display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:2px solid #d6d6d6}
+.step-h{display:flex;align-items:center;gap:10px}
+.steps .n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent-fill);color:var(--ink-strong);border:2px solid var(--accent-fill);display:flex;align-items:center;justify-content:center;font-size:15px;line-height:20px;font-weight:700}
+.steps h3{margin:0;font-size:18px;line-height:24px;font-weight:700}
+.steps p{font-size:15px;line-height:22px}
+.faqs{display:flex;flex-direction:column;gap:12px;max-width:880px}
+.faq{background:var(--light-grey);border-radius:12px;padding:0 24px}
+.faq summary{min-height:56px;display:flex;align-items:center;font-weight:700;cursor:pointer;list-style:none;padding:14px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;padding-left:16px;font-size:24px;font-weight:400;color:var(--orange-600)}
+.faq[open] summary::after{content:"–"}
+.faq p{padding:0 0 20px}
+.highlight{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px;background:var(--white);border-radius:12px;padding:24px 28px}
+.highlight .num{font-size:40px;line-height:48px;font-weight:700}
+.cta{background:var(--newel-orange);color:var(--newel-black)}
+.cta-in{max-width:1200px;margin:0 auto;padding:48px 24px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.cta a:not(.btn){color:var(--newel-black)}
+.btn-dark{background:var(--newel-black);color:var(--white);border-color:var(--newel-black)}
+.btn-outline-dark{background:transparent;color:var(--newel-black);border-color:var(--newel-black)}
+@media (prefers-reduced-motion:reduce){.card2,.ic,.more span{transition:none}.card2:hover,.card2:hover .more span{transform:none}}
+
+</style>
 </head>
 <body>
 <header style="background:var(--white);color:var(--newel-black);font-family:Roboto,system-ui,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:26px">
@@ -122,164 +167,120 @@ header nav .dd-panel a[aria-current="page"]{font-weight:700;background:var(--lig
 
 <main>
 <section class="sec" style="background:var(--white)">
-<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div class="wrap stack">
 <nav aria-label="Brödsmula" class="cap"><a href="index.html" style="color:var(--newel-grey)">Startsida</a> / <span style="color:var(--newel-black)">Privatperson / Villa</span></nav>
-<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px">
-<h1 class="h1">Laddbox för villa och hem</h1>
-<p class="sub">Ladda hemma med en laddbox som installeras av behöriga elinstallatörer.</p>
-<div style="display:flex;flex-wrap:wrap;gap:16px">
-<a class="btn btn-primary" href="kontakt.html">Kontakta oss</a>
-<a class="btn btn-secondary" href="intresseanmalan.html">Intresseanmälan</a>
+<div class="hero">
+<div class="hero-text">
+<h1 class="h1">El, laddning och belysning för villa och hem</h1>
+<p class="lead">Laddbox, LED-belysning och elinstallationer – utfört av behöriga elinstallatörer, med en kontakt hela vägen.</p>
+<div class="btn-row">
+<a class="btn btn-primary" href="offert.html">Begär offert</a>
+<a class="btn btn-secondary" href="kontakt.html">Kontakta oss</a>
 </div>
 </div>
-<img src="assets/villa-charging.jpg" fetchpriority="high" alt="Kvinna som startar laddningen med mobilen vid en laddbox på husväggen" style="flex:1 1 480px;min-width:0;width:100%;max-width:100%;aspect-ratio:4/3;object-fit:cover;object-position:40% 50%;border-radius:8px;display:block">
-</div>
-</div>
-</section>
-<section class="sec" style="background:var(--light-grey)">
-<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
-<div style="display:flex;flex-direction:column;gap:8px">
-<h2 class="h2p">Laddbox för hemmet</h2>
-<p style="max-width:720px">Vi hjälper dig från behov till fungerande laddning hemma.</p>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:24px">
-<article style="flex:1 1 320px;background:var(--white);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px">
-<h3 class="h3">Installerad av behöriga elinstallatörer</h3>
-<p>Laddboxen monteras av behöriga elinstallatörer.</p>
-</article>
-<article style="flex:1 1 320px;background:var(--white);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px">
-<h3 class="h3">Rätt laddbox för hemmet</h3>
-<p>[BESKRIV VAL AV LADDBOX FÖR VILLA: modeller och vad som skiljer dem]</p>
-</article>
-<article style="flex:1 1 320px;background:var(--white);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px">
-<h3 class="h3">Support efter installationen</h3>
-<p>Support för anläggningen efter installation, så att laddningen fortsätter fungera.</p>
-</article>
+<img class="hero-img" src="assets/villa-charging.jpg" fetchpriority="high" alt="Kvinna som startar laddningen med mobilen vid en laddbox på husväggen" style="object-position:40% 50%">
 </div>
 </div>
 </section>
+
+<section class="sec on-grey" style="background:var(--light-grey)">
+<div class="wrap stack">
+<div class="intro"><h2 class="h2p">Våra tjänster för hemmet</h2><p>Välj vad du behöver hjälp med – vi tar hand om resten.</p></div>
+<div class="grid4">
+<a class="card2" href="laddbox.html">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z"/><path d="m2 22 3-3"/><path d="M7.5 13.5 10 11"/><path d="M10.5 16.5 13 14"/><path d="m18 3-4 4h6l-4 4"/></svg></span>
+<h3>Laddbox</h3>
+<p>Ladda elbilen hemma med en laddbox som passar din bil och din elanläggning.</p>
+<span class="more">Mer om laddbox <span aria-hidden="true">→</span></span>
+</a>
+<a class="card2" href="led.html">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span>
+<h3>LED-belysning</h3>
+<p>Energisnål belysning inne och ute – lägre elkostnad och bättre ljus.</p>
+<span class="more">Mer om LED <span aria-hidden="true">→</span></span>
+</a>
+<a class="card2" href="offert.html">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>
+<h3>Elinstallationer</h3>
+<p>Nya uttag, elcentral, belysning och annat elarbete i hemmet.</p>
+<span class="more">Begär offert <span aria-hidden="true">→</span></span>
+</a>
+<a class="card2" href="supportavtal.html">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg></span>
+<h3>Support och service</h3>
+<p>Hjälp när något inte fungerar, och felanmälan direkt på webben.</p>
+<span class="more">Mer om support <span aria-hidden="true">→</span></span>
+</a>
+</div>
+</div>
+</section>
+
 <section class="sec" style="background:var(--white)">
-<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
-<h2 class="h2p">Det här ingår i lösningen</h2>
-<div style="display:flex;flex-wrap:wrap;gap:24px">
-<article style="flex:1 1 320px;background:var(--white);border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;display:flex;flex-direction:column">
-<div class="ph" role="img" aria-label="Bildplatshållare: laddbox" style="aspect-ratio:16/9">
-<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--newel-grey)" stroke-width="1.5" stroke-linecap="square"><rect x="3" y="4" width="18" height="16"/><circle cx="9" cy="10" r="1.5"/><path d="M3 18l6-5 4 3 3-2 5 4"/></svg>
-<span>[BILD: laddbox på husvägg, 16:9]</span>
-</div>
-<div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
-<h3 class="h3">Laddbox</h3>
-<p>Monteringsbox för din parkeringsplats hemma.</p>
-<a href="laddbox.html" style="font-weight:700;margin-top:auto;padding:8px 0">Se laddbox →</a>
-</div>
-</article>
-<article style="flex:1 1 320px;background:var(--white);border:1px solid #e0e0e0;border-radius:8px;overflow:hidden;display:flex;flex-direction:column">
-<div class="ph" role="img" aria-label="Bildplatshållare: supportavtal" style="aspect-ratio:16/9">
-<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--newel-grey)" stroke-width="1.5" stroke-linecap="square"><rect x="3" y="4" width="18" height="16"/><circle cx="9" cy="10" r="1.5"/><path d="M3 18l6-5 4 3 3-2 5 4"/></svg>
-<span>[BILD: installatör på plats, 16:9]</span>
-</div>
-<div style="padding:24px;display:flex;flex-direction:column;gap:12px;flex:1">
-<h3 class="h3">Supportavtal</h3>
-<p>Support för anläggningen efter installation, så att laddningen fortsätter fungera.</p>
-<a href="supportavtal.html" style="font-weight:700;margin-top:auto;padding:8px 0">Läs om supportavtal →</a>
-</div>
-</article>
-</div>
+<div class="wrap stack">
+<h2 class="h2p">Varför välja NEWEL för ditt hem?</h2>
+<ul class="grid4" style="list-style:none;margin:0;padding:0">
+<li class="card2">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+<h3>Behöriga elinstallatörer</h3>
+<p>Allt elarbete utförs av behöriga elinstallatörer och följer gällande regler.</p>
+</li>
+<li class="card2">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></svg></span>
+<h3>Tydlig offert</h3>
+<p>Du vet vad som ingår och vad det kostar innan arbetet börjar.</p>
+</li>
+<li class="card2">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="19" x2="5" y1="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span>
+<h3>Grön teknik-avdrag</h3>
+<p>För laddbox får du 50 % skattereduktion på arbete och material, direkt på fakturan.</p>
+</li>
+<li class="card2">
+<span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+<h3>Trygghet efteråt</h3>
+<p>Support och service även efter installationen.</p>
+</li>
+</ul>
 </div>
 </section>
-<section class="sec" style="background:var(--light-grey)">
-<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
-<h2 class="h2p">Vanliga frågor för dig med villa</h2>
-<div style="display:flex;flex-direction:column;gap:12px;max-width:880px">
-<details class="faq" open>
-<summary>Vad kostar det att installera en laddbox hemma?</summary>
-<p>Priset beror på laddbox, elanläggningens skick och kabeldragning. [KOMPLETTERA MED PRISEXEMPEL]</p>
-</details>
-<details class="faq">
-<summary>Hur lång tid tar installationen?</summary>
-<p>[BESKRIV TYPISK TIDSÅTGÅNG]</p>
-</details>
-<details class="faq">
-<summary>Finns det bidrag eller skattereduktion för laddbox?</summary>
-<p>Ja, via Skatteverkets Grön teknik-avdrag: 50 % av kostnaden för arbete och material, max 50 000 kr per person och år. Avdraget gäller inte ny eller utökad elcentral.</p>
-</details>
-</div>
-</div>
-</section>
-<section id="steg" style="background:var(--white);color:var(--newel-black);font-family:Roboto,system-ui,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:26px;padding:48px 0 0;overflow:hidden">
-<div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:24px">
-<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px">
-<div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
-<h2 style="margin:0;font-size:28px;line-height:36px;font-weight:700;color:var(--newel-black)">Från kontakt till installation i fem steg</h2>
-<p style="margin:0">Så här går det till när du installerar laddbox hemma tillsammans med NEWEL.</p>
-</div>
-</div>
-<ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px 24px">
-<li style="display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:2px solid #eeeeee">
-<div style="display:flex;align-items:center;gap:10px">
-<span aria-hidden="true" style="flex:none;width:32px;height:32px;box-sizing:border-box;border-radius:50%;background:#f15b22;color:#1a1a1a;border:2px solid #f15b22;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:20px;font-weight:700">1</span>
-<h3 style="margin:0;font-size:18px;line-height:24px;font-weight:700">Kontakt</h3>
-</div>
-<p style="margin:0;font-size:15px;line-height:22px">Du hör av dig och berättar om din bostad och var du vill ladda.</p>
-</li>
-<li style="display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:2px solid #eeeeee">
-<div style="display:flex;align-items:center;gap:10px">
-<span aria-hidden="true" style="flex:none;width:32px;height:32px;box-sizing:border-box;border-radius:50%;background:#ffffff;color:#262625;border:2px solid #262625;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:20px;font-weight:700">2</span>
-<h3 style="margin:0;font-size:18px;line-height:24px;font-weight:700">Genomgång</h3>
-</div>
-<p style="margin:0;font-size:15px;line-height:22px">Vi går igenom elanläggning, parkering och dina önskemål.</p>
-</li>
-<li style="display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:2px solid #eeeeee">
-<div style="display:flex;align-items:center;gap:10px">
-<span aria-hidden="true" style="flex:none;width:32px;height:32px;box-sizing:border-box;border-radius:50%;background:#ffffff;color:#262625;border:2px solid #262625;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:20px;font-weight:700">3</span>
-<h3 style="margin:0;font-size:18px;line-height:24px;font-weight:700">Offert</h3>
-</div>
-<p style="margin:0;font-size:15px;line-height:22px">Du får en tydlig offert innan arbetet börjar.</p>
-</li>
-<li style="display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:2px solid #eeeeee">
-<div style="display:flex;align-items:center;gap:10px">
-<span aria-hidden="true" style="flex:none;width:32px;height:32px;box-sizing:border-box;border-radius:50%;background:#ffffff;color:#262625;border:2px solid #262625;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:20px;font-weight:700">4</span>
-<h3 style="margin:0;font-size:18px;line-height:24px;font-weight:700">Installation</h3>
-</div>
-<p style="margin:0;font-size:15px;line-height:22px">Behöriga elinstallatörer monterar laddboxen hos dig.</p>
-</li>
-<li style="display:flex;flex-direction:column;gap:6px;padding-top:14px;border-top:2px solid #eeeeee">
-<div style="display:flex;align-items:center;gap:10px">
-<span aria-hidden="true" style="flex:none;width:32px;height:32px;box-sizing:border-box;border-radius:50%;background:#ffffff;color:#262625;border:2px solid #262625;display:flex;align-items:center;justify-content:center;font-size:15px;line-height:20px;font-weight:700">5</span>
-<h3 style="margin:0;font-size:18px;line-height:24px;font-weight:700">Uppstart och support</h3>
-</div>
-<p style="margin:0;font-size:15px;line-height:22px">Laddningen tas i drift och du har support att vända dig till.</p>
-</li>
+
+<section id="steg" class="sec" style="background:var(--light-grey)">
+<div class="wrap stack">
+<h2 class="h2p">Från kontakt till installation i fem steg</h2>
+<ol class="steps">
+<li><div class="step-h"><span class="n" aria-hidden="true">1</span><h3>Kontakt</h3></div><p>Du hör av dig och berättar vad du behöver hjälp med.</p></li>
+<li><div class="step-h"><span class="n" aria-hidden="true">2</span><h3>Genomgång</h3></div><p>Vi går igenom elanläggningen och dina önskemål.</p></li>
+<li><div class="step-h"><span class="n" aria-hidden="true">3</span><h3>Offert</h3></div><p>Du får en tydlig offert innan arbetet börjar.</p></li>
+<li><div class="step-h"><span class="n" aria-hidden="true">4</span><h3>Installation</h3></div><p>Behöriga elinstallatörer utför arbetet hos dig.</p></li>
+<li><div class="step-h"><span class="n" aria-hidden="true">5</span><h3>Uppstart och support</h3></div><p>Allt tas i drift och du har support att vända dig till.</p></li>
 </ol>
-<div style="background:var(--light-grey);border-radius:8px;padding:24px 28px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-start">
-<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:6px">
-<h3 style="margin:0;font-size:20px;line-height:28px;font-weight:700">Grön teknik-avdrag</h3>
-<p style="margin:0">Som privatperson får du skattereduktion via Skatteverkets Grön teknik-avdrag, direkt på fakturan.</p>
-<a href="laddbox.html#grants" style="font-weight:700;padding:6px 0;align-self:flex-start">Mer om bidrag →</a>
 </div>
-<div style="flex:0 1 220px;display:flex;flex-direction:column;gap:2px">
-<p style="margin:0;font-size:32px;line-height:40px;font-weight:700;color:var(--newel-black)">50 %</p>
-<p style="margin:0;font-size:15px;line-height:22px">av arbete och material, max 50 000 kr per person och år</p>
-</div>
-</div>
-</div>
-<div style="background:var(--newel-orange);color:var(--newel-black);margin-top:40px">
-<div style="max-width:1200px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between">
-<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:8px">
-<h3 style="margin:0;font-size:28px;line-height:36px;font-weight:700;color:var(--newel-black)">Redo att installera laddning?</h3>
-<p style="margin:0;color:var(--newel-black)">Berätta om ditt hem så återkommer vi med ett förslag. Svar inom [SVARSTID, t.ex. två arbetsdagar].</p>
-<p style="margin:0;font-weight:700;color:var(--newel-black)">Eller ring oss: 08-18 14 12</p>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:12px">
-<a class="btn btn-dark" href="kontakt.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--newel-black);color:var(--white);border:2px solid var(--newel-black);font-size:16px;line-height:24px;font-weight:700;border-radius:4px;text-decoration:none">Kontakta oss</a>
-<a class="btn btn-outline-dark" href="intresseanmalan.html" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:transparent;color:var(--newel-black);border:2px solid var(--newel-black);font-size:16px;line-height:24px;font-weight:700;border-radius:4px;text-decoration:none">Intresseanmälan</a>
-</div>
+</section>
+
+<section class="sec" style="background:var(--white)">
+<div class="wrap stack">
+<h2 class="h2p">Vanliga frågor för dig med villa</h2>
+<div class="faqs">
+<details class="faq" open><summary>Vad kostar det att installera en laddbox hemma?</summary><p>Priset beror på laddbox, elanläggningens skick och kabeldragning. [KOMPLETTERA MED PRISEXEMPEL]</p></details>
+<details class="faq"><summary>Hur lång tid tar installationen?</summary><p>[BESKRIV TYPISK TIDSÅTGÅNG]</p></details>
+<details class="faq"><summary>Finns det bidrag eller skattereduktion för laddbox?</summary><p>Ja, via Skatteverkets Grön teknik-avdrag: 50 % av kostnaden för arbete och material, max 50 000 kr per person och år. Avdraget gäller inte ny eller utökad elcentral.</p></details>
+<details class="faq"><summary>Kan ni hjälpa till med annat elarbete samtidigt?</summary><p>Ja. Berätta vad du behöver, till exempel LED-belysning, nya uttag eller en ny elcentral, så tar vi med det i offerten.</p></details>
 </div>
 </div>
 </section>
 </main>
-
+<section class="cta">
+<div class="cta-in">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:8px">
+<h2 style="margin:0;font-size:28px;line-height:36px;font-weight:700">Redo att komma igång?</h2>
+<p>Berätta om ditt hem och vad du behöver hjälp med, så återkommer vi med ett förslag.</p>
+<p style="font-weight:700">Eller ring oss: <a href="tel:+468181412">08-18 14 12</a></p>
+</div>
+<div class="btn-row" style="gap:12px">
+<a class="btn btn-dark" href="offert.html">Begär offert</a>
+<a class="btn btn-outline-dark" href="kontakt.html">Kontakta oss</a>
+</div>
+</div>
+</section>
 <footer style="background:var(--newel-black);color:var(--white);font-family:Roboto,system-ui,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:26px">
 <div style="max-width:1200px;margin:0 auto;padding:64px 24px 32px;display:flex;flex-direction:column;gap:48px">
 <div style="display:flex;flex-wrap:wrap;gap:48px">
